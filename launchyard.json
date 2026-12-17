@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Nimble Harbor",
+    "slug": "nimble-harbor",
+    "genre": "utility",
+    "seed": 951515680,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_ops",
+        "name": "Amber Ops",
+        "desc": "Amber on warm black",
+        "extra": {
+          "accent": "#FBBF24",
+          "bg": "#1C1917",
+          "danger": "#F87171",
+          "text": "#F5F0E6"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 11,
+      "name_max": 32,
+      "notes_limit": 16,
+      "poll_ticks": 3,
+      "tone_shift": -1
+    },
+    "description": "Nimble Harbor is a small tool built in Rust for one job: Log Scanner. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "8b1704b18fe1ee12820df60d61415792c913a4987126d6c971c40f98caa288ba",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "nimble_harbor/__init__.py",
+    "nimble_harbor/__main__.py",
+    "nimble_harbor/core.py",
+    "nimble_harbor/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
